@@ -94,3 +94,151 @@
         }
       ],
       "description": "Case Study: Technical SEO & Content Optimisation\n\nResults: 📈 72% increase in organic traffic | 🎯 65% increase in leads\n\nA dynamic website held back by technical SEO issues, underperforming content and a weak lead generation strategy was transformed through a full technical audit, fixing crawlability, indexation and duplicate content issues, optimising the site architecture for better search engine visibility, refreshing on-page content and metadata aligned to high-intent queries, and improving calls to action across key conversion pages — resulting in a 72% uplift in organic traffic and a 65% increase in leads.",
+      "results": [
+        "Fixed 2000+ technical SEO issues including crawl budget waste",
+        "Ranked #1 for 45+ high-intent keywords within 6 months",
+        "Improved DA from 49 to 51"
+      ]
+    },
+    "items": [
+      {
+        "image": "https://images.pexels.com/photos/5862374/pexels-photo-5862374.jpeg",
+        "title": "B2C Lead Generation",
+        "category": "Estate Agency. CRO",
+        "metric": {
+          "value": "+72%",
+          "label": "Conversion Rate"
+        },
+        "description": "Developed a brand-specific conversion rate strategy that directly contributed to improving the overall conversion rate and driving more measurable results for the business."
+      },
+      {
+        "image": "https://images.pexels.com/photos/139387/pexels-photo-139387.jpeg",
+        "title": "Multibrand Estate Agency",
+        "category": "Estate Agency · Local SEO",
+        "metric": {
+          "value": "30+",
+          "label": "#1 Keywords"
+        },
+        "description": "Took a multi-location estate agency from zero local search visibility to dominating the Google Local Pack across all branch locations, significantly increasing local reach and lead generation."
+      },
+      {
+        "image": "https://images.pexels.com/photos/3184311/pexels-photo-3184311.jpeg",
+        "title": "Agency White-Label SEO",
+        "category": "Agency · Strategy",
+        "metric": {
+          "value": "25+",
+          "label": "Client Accounts"
+        },
+        "description": "Built and managed white-label SEO operations for a digital marketing agency, handling 25+ client accounts simultaneously."
+      },
+      {
+        "image": "https://images.pexels.com/photos/3183174/pexels-photo-3183174.jpeg",
+        "title": "Multiregional Multilingual Estate Agency",
+        "category": "Estate Agency: SEO Strategy",
+        "metric": {
+          "value": "15+",
+          "label": "Countries Managed"
+        },
+        "description": "Planned and executed a full multiregional and multilingual SEO strategy across 15+ country-specific domains, covering hreflang implementation, CCTLD architecture, localised content strategy and technical SEO. Also managed GA4 setup, event tracking and performance reporting via Looker Studio to ensure maximum visibility and measurable results across all target markets."
+      },
+      {
+        "image": "https://images.pexels.com/photos/97080/pexels-photo-97080.jpeg",
+        "title": "Marketing Performance Reporting",
+        "category": "SEO & Analytics: Reporting",
+        "metric": {
+          "value": "50+",
+          "label": "Reports Delivered"
+        },
+        "description": "Designed and delivered comprehensive marketing performance reports using Looker Studio, transforming raw data into actionable insights to analyse campaign effectiveness, track KPIs and support data-driven decision making across all key channels."
+      },
+      {
+        "image": "https://images.pexels.com/photos/139387/pexels-photo-139387.jpeg",
+        "title": "AEO, GEO & Organic Search Growth",
+        "category": "Answer Engine Optimisation · Generative Engine Optimisation · SEO",
+        "metric": {
+          "value": "+128%",
+          "label": "Organic Traffic"
+        },
+        "description": "Expanded visibility across traditional search and AI-driven discovery through an integrated SEO, AEO and GEO approach. The strategy focused on creating clear, answer-led content; strengthening topical relevance and entity signals; adding relevant structured data to help search engines interpret page content; publishing an llms.txt file to provide AI systems with a concise guide to key website resources; and improving the consistency of business information across relevant online directories. These improvements supported stronger discoverability and a clearer path from search visibility to enquiry.",
+        "results": [
+          "+128% increase in organic traffic",
+          "+36% increase in leads",
+          "Improved content clarity and structure to support answer-led search experiences",
+          "Added relevant structured data and an llms.txt resource guide",
+          "Strengthened brand information consistency across relevant online directories"
+        ]
+      }
+    ]
+  },
+  "knowledge": {
+    "label": "Knowledge Panel",
+    "heading": "At a Glance",
+    "photo": "https://premalathaponnusamy-byte.github.io/mywebsite/images/Media%20(1).jpg",
+    "name": "Premalatha P",
+    "title": "SEO Manager",
+    "description": "Experienced SEO Manager specializing in technical SEO, content strategy, and data-driven organic growth for businesses across multiple industries.",
+    "facts": [
+      {
+        "label": "Experience",
+        "value": "9+ Years in SEO"
+      },
+      {
+        "label": "Specialisation",
+        "value": "SEO Strategy"
+      },
+      {
+        "label": "Industries",
+        "value": "Estate Agency, B2B Property Industry"
+      },
+      {
+        "label": "Based in",
+        "value": "India"
+      }
+    ],
+    "specializations": [
+      "Technical SEO",
+      "On-Page SEO",
+      "Content Strategy",
+      "Link Building",
+      "Local SEO",
+      "SEO Plan of Action",
+      "Strategy Planning",
+      "International SEO",
+      "AEO and GEO"
+    ],
+    "tools": [
+      "Google Analytics",
+      "Ahrefs",
+      "SEMrush",
+      "Screaming Frog",
+      "Google Search Console",
+      "Surfer SEO",
+      "Data Studio"
+    ],
+    "certifications": [
+      "Google Analytics Certified",
+      "HubSpot SEO Certified",
+      "SEMrush SEO Toolkit Certified"
+    ]
+  },
+  "contact": {
+    "label": "Let's Connect",
+    "heading": "Get in Touch",
+    "description": "Have a project in mind or want to discuss how SEO can grow your business? I'd love to hear from you.",
+    "email": "premalbe@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/premalatha-p-b4000411b/",
+    "location": "India",
+    "availability": "Open to opportunities",
+    "formSubjects": [
+      "SEO Audit Request",
+      "Content Strategy",
+      "Technical SEO",
+      "Local SEO",
+      "General Inquiry"
+    ]
+  },
+  "footer": {
+    "copyright": "© 2025 Premalatha P. All rights reserved.",
+    "tagline": "Growing businesses through strategic SEO"
+  }
+}
