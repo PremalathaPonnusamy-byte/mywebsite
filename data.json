@@ -64,6 +64,11 @@
         "icon": "lucide:bar-chart-3",
         "title": "Analytics & Reporting",
         "description": "Custom dashboards, ROI tracking, conversion analysis, and monthly performance reports with clear actionable insights."
+      },
+       {
+        "icon": "lucide:map-pin",
+        "title": "AEO & GEO – Optimising for the Future of Search",
+        "description": "Implement integrated Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO) strategies to improve brand visibility, strengthen topical authority and make website content easier for search engines and AI systems to discover, understand and reference."
       }
     ]
   },
@@ -145,6 +150,20 @@
           "label": "Reports Delivered"
         },
         "description": "Designed and delivered comprehensive marketing performance reports using Looker Studio, transforming raw data into actionable insights to analyse campaign effectiveness, track KPIs and support data-driven decision making across all key channels."
+      },
+      {
+        "image": "https://images.pexels.com/photos/139387/pexels-photo-139387.jpeg",
+        "title": "AEO, GEO & Organic Search Growth",
+        "category": "LLMs · AI Visibility",
+        "metric": {
+          "value": "36%",
+          "label": "Leads improved"
+        },
+         "metric": {
+          "value": "128%",
+          "label": "Improvement in AI traffic"
+        },
+        "description": "Expanded search visibility beyond traditional SEO, building a stronger foundation for organic growth in the evolving AI-powered search landscape."
       }
     ]
   },
