@@ -69,6 +69,11 @@
         "icon": "lucide:map-pin",
         "title": "AEO & GEO – Optimising for the Future of Search",
         "description": "Implement integrated Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO) strategies to improve brand visibility, strengthen topical authority and make website content easier for search engines and AI systems to discover, understand and reference."
+      },
+      {
+        "icon": "",
+        "title": "AEO & GEO – Optimising for the Future of Search",
+        "description": "Implement integrated Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO) strategies to improve brand visibility, strengthen topical authority and make website content easier for search engines and AI systems to discover, understand and reference."
       }
     ]
   },
@@ -159,14 +164,17 @@
           "value": "+128%",
           "label": "Organic Traffic"
         },
-        "description": "Expanded visibility across traditional search and AI-driven discovery through an integrated SEO, AEO and GEO approach. The strategy focused on creating clear, answer-led content; strengthening topical relevance and entity signals; adding relevant structured data to help search engines interpret page content; publishing an llms.txt file to provide AI systems with a concise guide to key website resources; and improving the consistency of business information across relevant online directories. These improvements supported stronger discoverability and a clearer path from search visibility to enquiry.",
-        "results": [
-          "+128% increase in organic traffic",
-          "+36% increase in leads",
-          "Improved content clarity and structure to support answer-led search experiences",
-          "Added relevant structured data and an llms.txt resource guide",
-          "Strengthened brand information consistency across relevant online directories"
-        ]
+        "description": "Expanded visibility across traditional search and AI-driven discovery through an integrated SEO, AEO and GEO approach. The strategy focused on creating clear, answer-led content; strengthening topical relevance and entity signals; adding relevant structured data to help search engines interpret page content; publishing an llms.txt file to provide AI systems with a concise guide to key website resources; and improving the consistency of business information across relevant online directories. These improvements supported stronger discoverability and a clearer path from search visibility to enquiry."
+      },
+      {
+        "image": "https://images.pexels.com/photos/139387/pexels-photo-139387.jpeg",
+        "title": "AEO, GEO & Organic Search Growth",
+        "category": "Answer Engine Optimisation · Generative Engine Optimisation · SEO",
+        "metric": {
+          "value": "+128%",
+          "label": "AI Traffic"
+        },
+        "description": "Expanded visibility across traditional search and AI-driven discovery through an integrated SEO, AEO and GEO approach. The strategy focused on creating clear, answer-led content; strengthening topical relevance and entity signals; adding relevant structured data to help search engines interpret page content; publishing an llms.txt file to provide AI systems with a concise guide to key website resources; and improving the consistency of business information across relevant online directories. These improvements supported stronger discoverability and a clearer path from search visibility to enquiry.\n            +128% increase in organic traffic,\n            +36% increase in leads,\n             Improved content clarity and structure to support answer-led search experiences,\n             Added relevant structured data and an llms.txt resource guide,\n             Strengthened brand information consistency across relevant online directories"
       }
     ]
   },
