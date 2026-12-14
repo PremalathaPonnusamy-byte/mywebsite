@@ -81,11 +81,11 @@
       "category": "Organic SEO: On-page and Off-page SEO",
       "metrics": [
         {
-          "value": "44%",
+          "value": "45%",
           "label": "Organic Traffic"
         },
         {
-          "value": "+65%",
+          "value": "+20%",
           "label": "Conversions"
         },
         {
@@ -93,7 +93,7 @@
           "label": "ROI"
         }
       ],
-      "description": "Case Study: Technical SEO & Content Optimisation\n\nResults: 📈 72% increase in organic traffic | 🎯 65% increase in leads\n\nA dynamic website held back by technical SEO issues, underperforming content and a weak lead generation strategy was transformed through a full technical audit, fixing crawlability, indexation and duplicate content issues, optimising the site architecture for better search engine visibility, refreshing on-page content and metadata aligned to high-intent queries, and improving calls to action across key conversion pages — resulting in a 72% uplift in organic traffic and a 65% increase in leads.",
+      "description": "Case Study: Technical SEO & Content Optimisation\n\nResults: 📈 45% increase in organic traffic | 🎯 20% increase in leads\n\nA dynamic website held back by technical SEO issues, underperforming content and a weak lead generation strategy was transformed through a full technical audit, fixing crawlability, indexation and duplicate content issues, optimising the site architecture for better search engine visibility, refreshing on-page content and metadata aligned to high-intent queries, and improving calls to action across key conversion pages — resulting in a 72% uplift in organic traffic and a 65% increase in leads.",
       "results": [
         "Fixed 2000+ technical SEO issues including crawl budget waste",
         "Ranked #1 for 45+ high-intent keywords within 6 months",
@@ -106,7 +106,7 @@
         "title": "B2C Lead Generation",
         "category": "Estate Agency. CRO",
         "metric": {
-          "value": "+72%",
+          "value": "+67%",
           "label": "Conversion Rate"
         },
         "description": "Developed a brand-specific conversion rate strategy that directly contributed to improving the overall conversion rate and driving more measurable results for the business."
@@ -136,8 +136,8 @@
         "title": "Multiregional Multilingual Estate Agency",
         "category": "Estate Agency: SEO Strategy",
         "metric": {
-          "value": "15+",
-          "label": "Countries Managed"
+          "value": "17+",
+          "label": "Global Markets"
         },
         "description": "Planned and executed a full multiregional and multilingual SEO strategy across 15+ country-specific domains, covering hreflang implementation, CCTLD architecture, localised content strategy and technical SEO. Also managed GA4 setup, event tracking and performance reporting via Looker Studio to ensure maximum visibility and measurable results across all target markets."
       },
