@@ -212,22 +212,23 @@
           <div class="grid sm:grid-cols-2 gap-6">
             <div>
               <label class="block text-xs text-gray-500 uppercase tracking-widest mb-2">Name</label>
-              <input type="text" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-pk-500/50 focus:bg-white/[0.07] transition-all placeholder:text-gray-600" placeholder="Your name">
+              <input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-pk-500/50 focus:bg-white/[0.07] transition-all placeholder:text-gray-600" placeholder="Your name">
             </div>
             <div>
               <label class="block text-xs text-gray-500 uppercase tracking-widest mb-2">Email</label>
-              <input type="email" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-pk-500/50 focus:bg-white/[0.07] transition-all placeholder:text-gray-600" placeholder="you@email.com">
+              <input type="email" name="email" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-pk-500/50 focus:bg-white/[0.07] transition-all placeholder:text-gray-600" placeholder="you@email.com">
             </div>
           </div>
           <div>
             <label class="block text-xs text-gray-500 uppercase tracking-widest mb-2">Subject</label>
-            <select id="subjectSelect" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-pk-500/50 transition-all appearance-none cursor-pointer">
+            <select id="subjectSelect" name="subject" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-pk-500/50 transition-all appearance-none cursor-pointer">
             </select>
           </div>
           <div>
             <label class="block text-xs text-gray-500 uppercase tracking-widest mb-2">Message</label>
-            <textarea rows="5" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-pk-500/50 focus:bg-white/[0.07] transition-all placeholder:text-gray-600 resize-none" placeholder="Tell me about your project..."></textarea>
+            <textarea name="message" rows="5" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-pk-500/50 focus:bg-white/[0.07] transition-all placeholder:text-gray-600 resize-none" placeholder="Tell me about your project..."></textarea>
           </div>
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <button type="submit" class="group px-8 py-3.5 bg-pk-500 hover:bg-pk-600 text-white text-sm font-medium rounded-full transition-all duration-300 flex items-center gap-2">
             Send Message
             <span class="iconify group-hover:translate-x-1 transition-transform" data-icon="lucide:send" data-width="16"></span>
@@ -257,20 +258,6 @@
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
               <span id="contact-availability" class="text-green-400 text-sm"></span>
-            </div>
-          </div>
-          <div class="pt-4 border-t border-white/5">
-            <p class="text-xs text-gray-500 uppercase tracking-widest mb-4">Quick Connect</p>
-            <div class="flex gap-3">
-              <a href="#" class="w-10 h-10 rounded-full border border-white/10 hover:border-pk-500/50 hover:bg-pk-500/10 flex items-center justify-center transition-all">
-                <span class="iconify text-gray-400" data-icon="lucide:linkedin" data-width="18"></span>
-              </a>
-              <a href="#" class="w-10 h-10 rounded-full border border-white/10 hover:border-pk-500/50 hover:bg-pk-500/10 flex items-center justify-center transition-all">
-                <span class="iconify text-gray-400" data-icon="lucide:twitter" data-width="18"></span>
-              </a>
-              <a href="#" class="w-10 h-10 rounded-full border border-white/10 hover:border-pk-500/50 hover:bg-pk-500/10 flex items-center justify-center transition-all">
-                <span class="iconify text-gray-400" data-icon="lucide:github" data-width="18"></span>
-              </a>
             </div>
           </div>
         </div>
@@ -575,10 +562,30 @@
     });
 
     // ========== CONTACT FORM ==========
-    document.getElementById('contactForm').addEventListener('submit', (e) => {
+    const FORM_ENDPOINT = 'https://formsubmit.co/ajax/premalbe@gmail.com';
+
+    document.getElementById('contactForm').addEventListener('submit', async (e) => {
       e.preventDefault();
-      showToast('Message sent! I\'ll get back to you soon.');
-      e.target.reset();
+      const form = e.target;
+      const button = form.querySelector('button[type="submit"]');
+      button.disabled = true;
+      try {
+        const data = Object.fromEntries(new FormData(form));
+        data._subject = 'Portfolio enquiry: ' + data.subject;
+        const res = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data)
+        });
+        const out = await res.json();
+        if (!res.ok || String(out.success) !== 'true') throw new Error(out.message);
+        showToast('Message sent! I\'ll get back to you soon.');
+        form.reset();
+      } catch (err) {
+        showToast('Message not sent. Please email me directly.');
+      } finally {
+        button.disabled = false;
+      }
     });
 
     function showToast(msg) {
