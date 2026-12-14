@@ -230,7 +230,7 @@
           </div>
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <button type="submit" class="group px-8 py-3.5 bg-pk-500 hover:bg-pk-600 text-white text-sm font-medium rounded-full transition-all duration-300 flex items-center gap-2">
-            Send Message
+            Send on WhatsApp
             <span class="iconify group-hover:translate-x-1 transition-transform" data-icon="lucide:send" data-width="16"></span>
           </button>
         </form>
@@ -562,30 +562,22 @@
     });
 
     // ========== CONTACT FORM ==========
-    const FORM_ENDPOINT = 'https://formsubmit.co/ajax/premalbe@gmail.com';
+    // Country code + number, digits only. Example: 919876543210
+    const WHATSAPP_NUMBER = '919788226192';
 
-    document.getElementById('contactForm').addEventListener('submit', async (e) => {
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
       e.preventDefault();
-      const form = e.target;
-      const button = form.querySelector('button[type="submit"]');
-      button.disabled = true;
-      try {
-        const data = Object.fromEntries(new FormData(form));
-        data._subject = 'Portfolio enquiry: ' + data.subject;
-        const res = await fetch(FORM_ENDPOINT, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify(data)
-        });
-        const out = await res.json();
-        if (!res.ok || String(out.success) !== 'true') throw new Error(out.message);
-        showToast('Message sent! I\'ll get back to you soon.');
-        form.reset();
-      } catch (err) {
-        showToast('Message not sent. Please email me directly.');
-      } finally {
-        button.disabled = false;
+      if (!/^\d{10,15}$/.test(WHATSAPP_NUMBER)) {
+        showToast('WhatsApp is not set up yet. Please email me.');
+        return;
       }
+      const d = Object.fromEntries(new FormData(e.target));
+      if (d._honey) return;
+      const text = `New portfolio enquiry\nName: ${d.name}\nEmail: ${d.email}\nSubject: ${d.subject}\nMessage: ${d.message}`;
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+      const win = window.open(url, '_blank');
+      if (win) win.opener = null; else window.location.href = url;
+      showToast('Opening WhatsApp. Press Send there to deliver your message.');
     });
 
     function showToast(msg) {
